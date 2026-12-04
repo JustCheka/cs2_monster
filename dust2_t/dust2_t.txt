@@ -3631,4 +3631,102 @@
 		MasterNodeId = "b9a16dfb-08b2-48d0-bdf0-bf1e48b3fb1b"
 		DistanceThreshold = 80.0
 	}
+	MapAnnotationNode111 = 
+	{
+		Enabled = true
+		Type = "grenade"
+		Id = "8669a8b8-b3ca-4f00-aab7-9941c6e6d0dc"
+		SubType = "main"
+		Position = [ -1682.0315, 1272.3882, 36.864456 ]
+		Angles = [ 0.0, 107.47409, 0.0 ]
+		VisiblePfx = true
+		Color = [ 255, 255, 255 ]
+		TextPositionOffset = [ 0.0, 0.0, 60.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Молик на буст"
+			FontSize = 125
+			FadeInDist = 600.0
+			FadeOutDist = 40.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "середина белового пятна выше темного камушка"
+			FontSize = 75
+			FadeInDist = 300.0
+			FadeOutDist = 40.0
+			ShowBackground = true
+		}
+		StreakLimitGuidesOn = 2
+		StreakLimitGuidesOff = 2
+		JumpThrow = false
+		GrenadeType = "molotov"
+	}
+	MapAnnotationNode112 = 
+	{
+		Enabled = true
+		Type = "grenade"
+		Id = "6d94cf4f-08fc-4b00-930f-c9b262d1e5c2"
+		SubType = "aim_target"
+		Position = [ -1696.5925, 1318.6426, 186.19522 ]
+		Angles = [ -60.992664, 107.47414, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, 30.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Молик на буст"
+			FontSize = 125
+			FadeInDist = 50.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "W + JumpThrow чуть ниже пятна"
+			FontSize = 75
+			FadeInDist = 50.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "8669a8b8-b3ca-4f00-aab7-9941c6e6d0dc"
+	}
+	MapAnnotationNode113 = 
+	{
+		Enabled = true
+		Type = "grenade"
+		Id = "03b3c789-3ddd-4e4e-9609-84ee2a4fc0c5"
+		SubType = "destination"
+		Position = [ -1799.8412, 1819.9607, 401.19128 ]
+		Angles = [ -60.992664, 107.47414, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, 0.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 50.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 50.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "8669a8b8-b3ca-4f00-aab7-9941c6e6d0dc"
+		DistanceThreshold = 80.0
+	}
 }
